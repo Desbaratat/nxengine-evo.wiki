@@ -1,5 +1,6 @@
 **Download [Cave Story](http://www.cavestory.org/downloads/cavestoryen.zip) fan Translation and unzip it:**
 
+![cavestory](https://user-images.githubusercontent.com/48249322/118412009-ee581900-b697-11eb-8bbb-fe5735d64bcf.PNG)
 
 **To build the game just need to meet some requeriments:** 
 
@@ -28,3 +29,15 @@ cd build
 cmake ..
 
 make -j3
+
+**Copy the following into the unzipped Cave Story directory:**
+
+The extract and nx binaries
+
+The data folder
+
+Run extract and check that it finishes without errors
+
+Run nx and enjoy!
+
+
