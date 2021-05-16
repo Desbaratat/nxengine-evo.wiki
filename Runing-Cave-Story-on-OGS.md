@@ -17,7 +17,7 @@ libjpeg-devel
 
 **Then compile:**
 
-git clone https://github.com/nxengine/nxengine-evo
+git clone https://github.com/Desbaratat/nxengine-evo.git
 
 cd ./nxengine-evo
 
