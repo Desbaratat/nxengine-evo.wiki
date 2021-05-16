@@ -54,3 +54,7 @@ To play with the "Remastered" soundtrack, copy the Ogg11 folder.
 
 /home/odroid/.local/share/nxengine/nxengine-evo/
 
+**Translations**
+
+You can find last translations [here](https://github.com/nxengine/translations/releases).
+
