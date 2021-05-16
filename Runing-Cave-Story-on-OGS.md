@@ -1,7 +1,7 @@
-Download [Cave Story](http://www.cavestory.org/downloads/cavestoryen.zip) fan Translation and unzip it:
+**Download [Cave Story](http://www.cavestory.org/downloads/cavestoryen.zip) fan Translation and unzip it:**
 
 
-To build the game just need to meet some requeriments: 
+**To build the game just need to meet some requeriments:** 
 
 gcc/g++
 
@@ -15,7 +15,7 @@ SDL2_mixer-devel
 
 libjpeg-devel
 
-Then compile: 
+**Then compile: **
 
 git clone https://github.com/nxengine/nxengine-evo
 
