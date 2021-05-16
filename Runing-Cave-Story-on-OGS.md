@@ -15,7 +15,7 @@ SDL2_mixer-devel
 
 libjpeg-devel
 
-**Then compile: **
+**Then compile:**
 
 git clone https://github.com/nxengine/nxengine-evo
 
