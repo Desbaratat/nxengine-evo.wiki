@@ -13,6 +13,7 @@ libjpeg-devel
 Then compile: 
 
 git clone https://github.com/nxengine/nxengine-evo
+
 cd ./nxengine-evo
 mkdir build
 cd build
