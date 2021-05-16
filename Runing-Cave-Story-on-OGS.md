@@ -44,4 +44,13 @@ Run **nx** and enjoy!
 
 First time game may not run on ogs and need to plug keyboard to configure controls.
 
+**Soundtrack options**
+
+To play with the "New" soundtrack, copy the Ogg folder found in Cave Story+ (steam or epic games) to the **data** folder.
+
+To play with the "Remastered" soundtrack, copy the Ogg11 folder.
+
+**Save files and settings.**
+
+/home/odroid/.local/share/nxengine/nxengine-evo/
 
