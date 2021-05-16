@@ -32,6 +32,8 @@ make -j3
 
 **Copy the following into the unzipped Cave Story directory:**
 
+![cave story 2](https://user-images.githubusercontent.com/48249322/118412100-73433280-b698-11eb-8ec0-410cf852de7e.PNG)
+****
 The extract and nx binaries
 
 The data folder
