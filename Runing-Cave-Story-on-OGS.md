@@ -42,4 +42,6 @@ Run **nxextract** and check that it finishes without errors
 
 Run **nx** and enjoy!
 
+First time game may not run on ogs and need to plug keyboard to configure controls.
+
 
