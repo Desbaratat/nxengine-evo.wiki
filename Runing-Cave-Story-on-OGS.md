@@ -34,15 +34,11 @@ make -j3
 
 ![cave story 2](https://user-images.githubusercontent.com/48249322/118412100-73433280-b698-11eb-8ec0-410cf852de7e.PNG)
 
-The **nxextract** and **nxengine-evo** binaries
+**nxextract** and **nxengine-evo** binaries and **data** folder
 
-The **data** folder
+First time you need to run **nxextract** and check that it finishes without errors, then you only need to run **nxengine-evo** and enjoy!
 
-Run **nxextract** and check that it finishes without errors
-
-Run **nx** and enjoy!
-
-First time game may not run on ogs and need to plug keyboard to configure controls.
+First time game may not run on ogs, and need to plug keyboard to configure controls.
 
 **Soundtrack options**
 
@@ -56,5 +52,5 @@ To play with the "Remastered" soundtrack, copy the Ogg11 folder.
 
 **Translations**
 
-You can find last translations [here](https://github.com/nxengine/translations/releases).
+You can browse [this repository](https://github.com/nxengine/translations/releases) for available translations. Then place in data/Lang folder.
 
